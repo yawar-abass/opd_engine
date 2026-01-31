@@ -1,0 +1,44 @@
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Backend (Python/FastAPI) ---
+backend/**/__pycache__/
+backend/**/*.py[cod]
+backend/**/.venv/
+backend/**/venv/
+backend/**/.env
+backend/**/.pytest_cache/
+backend/**/.python-version
+
+# Database Files
+backend/*.db
+backend/*.sqlite3
+backend/sql_app.db
+backend/opd_hospital.db
+
+# --- Frontend (Next.js/Node) ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Frontend Debug logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# --- IDE/Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
