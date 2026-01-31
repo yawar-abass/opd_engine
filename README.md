@@ -97,6 +97,52 @@ frontend/
 
 ---
 
+## 🚀 Setup & Execution Guide
+
+### 1. Prerequisites
+
+- **Python 3.10+**
+- **Node.js 18+**
+- **pnpm** (Recommended) or **npm**
+
+### 2. Backend Setup (FastAPI)
+
+```bash
+cd backend
+
+uv sync
+
+uv run alembic upgrade head  # Apply migrations
+
+uv run python -m app.seed  # Seed simulation data
+
+uv run fastapi dev
+
+```
+
+### 3. Frontend Setup (Next.js)
+
+```bash
+cd frontend
+pnpm install  # or npm install
+pnpm dev      # or npm run dev
+```
+
 ## Conclusion 🏁
 
 This engine addresses the core hospital scheduling problem: static scheduling in a dynamic environment. By combining hard capacity limits with elastic time recalculation, it reduces patient anxiety and optimizes clinician throughput.
+
+### 🖼️ System Preview
+
+#### Home Page
+
+![Public Status Board](./docs/img/home.png)
+
+#### Doctor's Station
+
+![Doctor Dashboard](./docs/img/doctor.png)
+![Doctor Dashboard](./docs/img/doctor2.png)
+
+#### Reception & Booking
+
+![Reception Portal](./docs/img/reception.png)
